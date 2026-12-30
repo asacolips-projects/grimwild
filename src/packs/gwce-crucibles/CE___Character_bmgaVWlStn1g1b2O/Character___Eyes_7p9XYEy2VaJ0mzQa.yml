@@ -1,7 +1,7 @@
 name: Character - Eyes
 formula: 1d36
 results:
-  - name: lilting
+  - name: tormented
     range:
       - 1
       - 1
@@ -23,7 +23,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.z1Wtjb844CAmg96H'
-  - name: clear
+  - name: joyous
     range:
       - 2
       - 2
@@ -45,7 +45,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.GYps51hT2UgsWz7m'
-  - name: gravelly
+  - name: hard
     range:
       - 3
       - 3
@@ -67,7 +67,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.4JV6xHYHJgkbDwRh'
-  - name: pleasant
+  - name: glowing
     range:
       - 4
       - 4
@@ -89,7 +89,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.ydpL3X9StUrvqBKa'
-  - name: commanding
+  - name: stern
     range:
       - 5
       - 5
@@ -111,7 +111,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.FSja3AVBkiPORrfZ'
-  - name: piercing
+  - name: calculating
     range:
       - 6
       - 6
@@ -133,7 +133,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.levUPIxAeV1WuDft'
-  - name: melodious
+  - name: haunted
     range:
       - 7
       - 7
@@ -155,7 +155,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.SfPZlo76P0iWGMwn'
-  - name: resonant
+  - name: kind
     range:
       - 8
       - 8
@@ -177,7 +177,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.SS9Jt0kfFsyU4M55'
-  - name: hearty
+  - name: dead
     range:
       - 9
       - 9
@@ -199,7 +199,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.bhw8a6n1OlRl3Z43'
-  - name: sharp
+  - name: animal
     range:
       - 10
       - 10
@@ -221,7 +221,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.s35Nc2dDrifWOUWC'
-  - name: raspy
+  - name: piercing
     range:
       - 11
       - 11
@@ -243,7 +243,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.cDSiaTrAYy9WQ0EL'
-  - name: murmuring
+  - name: brooding
     range:
       - 12
       - 12
@@ -265,7 +265,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.ZemtPBJCZicHni0d'
-  - name: soft
+  - name: questioning
     range:
       - 13
       - 13
@@ -287,7 +287,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.YXha1IjbdM0EZAwK'
-  - name: rumbling
+  - name: sharp
     range:
       - 14
       - 14
@@ -309,7 +309,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.HoX0GbAbxfPTNVHu'
-  - name: measured
+  - name: eager
     range:
       - 15
       - 15
@@ -331,7 +331,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.3zGJwEh5URhRSjPW'
-  - name: well-spoken
+  - name: shifty
     range:
       - 16
       - 16
@@ -353,7 +353,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.vhy8GS0k2JMSf7D3'
-  - name: soothing
+  - name: gentle
     range:
       - 17
       - 17
@@ -375,7 +375,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.eMrFazlEY6F1VSFQ'
-  - name: shrill
+  - name: lifeless
     range:
       - 18
       - 18
@@ -397,7 +397,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.3GrefpNZw9Ty6hmJ'
-  - name: crackling
+  - name: shrouded
     range:
       - 19
       - 19
@@ -419,7 +419,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.K3roKwweDfE249uO'
-  - name: calm
+  - name: sad
     range:
       - 20
       - 20
@@ -441,7 +441,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.2l9FDsyiwmNkOoYi'
-  - name: barking
+  - name: smoldering
     range:
       - 21
       - 21
@@ -463,7 +463,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.nnxwqbRZExtW8HVw'
-  - name: confident
+  - name: cunning
     range:
       - 22
       - 22
@@ -485,7 +485,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.WfMaixSdpDJO93iU'
-  - name: nasally
+  - name: hollow
     range:
       - 23
       - 23
@@ -507,7 +507,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.3wZSeTaQw2FlypWq'
-  - name: velvety
+  - name: weary
     range:
       - 24
       - 24
@@ -529,7 +529,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.lHX1d9PzNxr4htQH'
-  - name: whispering
+  - name: knowing
     range:
       - 25
       - 25
@@ -551,7 +551,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.TwAECstG9SgTfpXA'
-  - name: booming
+  - name: wise
     range:
       - 26
       - 26
@@ -573,7 +573,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.aWbpX90Gznozi3NF'
-  - name: growling
+  - name: warm
     range:
       - 27
       - 27
@@ -595,7 +595,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.1mVM5WYeXHzbaZZW'
-  - name: earnest
+  - name: wild
     range:
       - 28
       - 28
@@ -617,7 +617,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.iB83IzO5YppZlEs1'
-  - name: pompous
+  - name: sparkling
     range:
       - 29
       - 29
@@ -639,7 +639,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.jtMKBmEHKeIPmfor'
-  - name: monotone
+  - name: bright
     range:
       - 30
       - 30
@@ -661,7 +661,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.xdrzIVaUiPipmilL'
-  - name: roaring
+  - name: fiery
     range:
       - 31
       - 31
@@ -683,7 +683,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.MebnHvfbMUVJ1O8w'
-  - name: carries
+  - name: haunting
     range:
       - 32
       - 32
@@ -705,7 +705,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.0oTJcDM8NP3zg3Il'
-  - name: sing-song
+  - name: searing
     range:
       - 33
       - 33
@@ -727,7 +727,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.l5A0kMaCuqs0kziD'
-  - name: quiet
+  - name: soulful
     range:
       - 34
       - 34
@@ -749,7 +749,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.OkjwY9GWrkxwbcSY'
-  - name: breathy
+  - name: glassy
     range:
       - 35
       - 35
@@ -771,7 +771,7 @@ results:
       duplicateSource: null
       exportSource: null
     _key: '!tables.results!7p9XYEy2VaJ0mzQa.kZNj4pXMhTYvmJTB'
-  - name: hoarse
+  - name: unreadable
     range:
       - 36
       - 36

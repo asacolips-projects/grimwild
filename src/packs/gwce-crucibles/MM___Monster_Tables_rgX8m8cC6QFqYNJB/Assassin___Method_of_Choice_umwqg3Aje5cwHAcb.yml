@@ -3,7 +3,7 @@ description: ''
 formula: 1d6
 results:
   - name: ''
-    description: <b>Poisoned drink</b>, at a toast of their honor.
+    description: <b>Poisoned drink</b>, at a toast in their honor.
     range:
       - 1
       - 1
