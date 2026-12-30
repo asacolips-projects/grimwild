@@ -25,7 +25,7 @@ results:
       exportSource: null
     _key: '!tables.results!TtnGtJZMBVOTqwd7.eMjFr5aNyGNVpHgb'
   - name: ''
-    description: <b>GLowstone ridges</b>, drawing it to light and heat.
+    description: <b>Glowstone ridges</b>, drawing it to light and heat.
     range:
       - 2
       - 2
@@ -91,7 +91,7 @@ results:
       exportSource: null
     _key: '!tables.results!TtnGtJZMBVOTqwd7.ovd4bAdwr0kAxYMK'
   - name: ''
-    description: <b>Sulfer crust</b>, releasing bursts of choking gas
+    description: <b>Sulfur crust</b>, releasing bursts of choking gas
     range:
       - 5
       - 5
@@ -113,7 +113,7 @@ results:
       exportSource: null
     _key: '!tables.results!TtnGtJZMBVOTqwd7.axEMLLKuAvuBzm8d'
   - name: ''
-    description: <b>Pyrite veins</b>, drawing it to shiny things it hards.
+    description: <b>Pyrite veins</b>, drawing it to shiny things it hoards.
     range:
       - 6
       - 6

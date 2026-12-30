@@ -425,7 +425,7 @@ pages:
       content: >-
         <p><em><strong>AKA the priest, zealot,
         chosen</strong></em></p><p><em>You serve as a conduit for the divine,
-        chanelling holy power to safeguard the faithful and do your god's
+        channeling holy power to safeguard the faithful and do your god's
         bidding.</em></p><p><strong>Core Talent:</strong>
         @UUID[Compendium.grimwild.gwce-talents.Item.a5FCPZXbBkrFhAkr]{Channel
         Divinity}</p><p><strong>Path Talents:</strong>
@@ -753,8 +753,8 @@ pages:
     text:
       format: 1
       content: >-
-        <p><em><strong>AKA the blademaster, duelist,
-        sargeant</strong></em></p><p><em>You become one with your weapon, and
+        <p><em><strong>AKA the blademaster, warrior,
+        sergeant</strong></em></p><p><em>You become one with your weapon, and
         through it, you find your real purpose in this
         life.</em></p><p><strong>Core Talent:</strong>
         @UUID[Compendium.grimwild.gwce-talents.Item.Z0LTcQtNUVNcoVIm]{Weapon
